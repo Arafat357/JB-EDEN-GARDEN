@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JB-EDEN GARDEN - Authentic African & Caribbean Flavors</title>
+    <meta name="description" content="JB-EDEN GARDEN provides premium African and Caribbean catering for events, corporate lunch, and home delivery. Authentic flavors, fresh ingredients.">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="JB-EDEN GARDEN Catering">
+    <meta property="og:description" content="Authentic African & Caribbean Flavors delivered to your door or event.">
+    <meta property="og:image" content="images/jollof.jpg">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!--
+    ============================================
+    KNOWN LIMITATIONS
+    ============================================
+    1. Gallery uses CSS-generated colored placeholders instead of actual images
+    2. Menu items are static HTML (no backend database)
+    3. Contact form is not functional (static only)
+    4. No user authentication
+    5. No shopping cart or order processing
+    6. WhatsApp links open in browser (requires WhatsApp Web or mobile app)
+    7. No cross-browser animation optimization
+    8. Mobile menu closes only via click or direct link navigation
+
+    ============================================
+    FUTURE IMPROVEMENTS
+    ============================================
+    1. Add actual image CDN with optimization
+    2. Implement backend API for menu management
+    3. Create functional booking/order system
+    4. Add email confirmation for orders
+    5. Implement user account system
+    6. Add Google Analytics tracking
+    7. Create admin dashboard for content updates
+    8. Add testimonials/reviews section
+    9. Implement search functionality for menu
+    10. Add dietary preferences filtering (vegetarian, gluten-free, etc.)
+    11. Create loyalty/rewards program
+    12. Add multi-language support
+    13. Implement real-time order status tracking
+    14. Add social media integration
+    15. Create mobile app version
+    ============================================
+    -->
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Hamburger Menu Toggle (mobile) -->
+            <div class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu" role="button" tabindex="0">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <!-- Logo/Brand -->
+            <div class="nav-logo">
+                <img src="images/logo.png" alt="JB-EDEN GARDEN Logo" class="logo-img">
+                <span>JB-EDEN GARDEN</span>
+            </div>
+
+            <!-- Nav Links -->
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="menu.html" class="nav-link">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Search toggle (mobile only) -->
+            <button class="search-toggle-btn" id="searchToggle" aria-label="Toggle search">🔍</button>
+
+            <!-- Search Bar -->
+            <div class="search-container" id="searchContainer">
+                <input type="text" id="searchInput" class="search-input" placeholder="Search menu..." aria-label="Search menu">
+                <button id="searchBtn" class="search-btn" aria-label="Submit search">🔍</button>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <img src="images/logo.png" alt="JB-EDEN GARDEN" class="hero-logo">
+            <h1 class="hero-title">JB-EDEN GARDEN</h1>
+            <p class="hero-tagline">Authentic African & Caribbean Flavors</p>
+            <div class="hero-buttons">
+                <a href="menu.html" class="btn btn-primary">Explore Menu</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>JB-EDEN GARDEN brings authentic African and Caribbean flavors to your table. With over a decade of culinary excellence, we specialize in traditional recipes with premium ingredients. Whether it's corporate events, birthdays, or intimate gatherings, we deliver experience through taste.</p>
+        </div>
+    </section>
+
+    <!-- POPULAR DISHES SECTION -->
+    <section class="menu">
+        <div class="container">
+            <h2>Most Popular Dishes</h2>
+            <p style="text-align: center; color: #666; margin-bottom: 40px; font-size: 1.05rem;">
+                Check out our most loved dishes. Visit our <a href="menu.html" style="color: #d35400; font-weight: bold;">full menu</a> for complete selection.
+            </p>
+
+            <div class="menu-grid">
+                <!-- Jollof Rice -->
+                <div class="menu-item">
+                    <div class="menu-image"><img src="images/jollof.jpg" alt="Signature Smoky Party Jollof Rice" loading="lazy"></div>
+                    <div class="menu-details">
+                        <h4>Signature Smoky Party Jollof Rice</h4>
+                        <p class="menu-desc">Our signature Nigerian Party Jollof Rice is slow-cooked in a rich tomato and scotch bonnet reduction. Infused with authentic spices to achieve that distinct, nostalgic smoky aroma of Lagos. Served with Plantain.</p>
+                        <p class="price">From £12.50</p>
+                        <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20the%20Signature%20Smoky%20Party%20Jollof%20Rice" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Fried Rice -->
+                <div class="menu-item">
+                    <div class="menu-image"><img src="images/fried-rice.jpg" alt="Fried Rice" loading="lazy"></div>
+                    <div class="menu-details">
+                        <h4>Nigerian Special Fried Rice</h4>
+                        <p class="menu-desc">Our Special Fried Rice is packed with fresh carrots, peas, and sweet corn, then stir-fried with shrimp and liver for a deep, savory taste. Perfectly paired with Grilled Chicken or Turkey.</p>
+                        <p class="price">From £12.50</p>
+                        <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20the%20Nigerian%20Special%20Fried%20Rice" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Ofada Rice -->
+                <div class="menu-item">
+                    <div class="menu-image"><img src="images/ofada.jpg" alt="Ofada Rice & Ayamase Sauce" loading="lazy"></div>
+                    <div class="menu-details">
+                        <h4>Ofada Rice & Ayamase Sauce</h4>
+                        <p class="menu-desc">The premium "Designer Stew." Spicy Green Pepper sauce cooked with bleached palm oil, Iru (locust beans), and chunks of assorted meat. Served with aromatic, unpolished local Ofada rice.</p>
+                        <p class="price">£17.50</p>
+                        <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Ofada%20Rice%20and%20Ayamase%20Sauce" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Egusi Soup -->
+                <div class="menu-item">
+                    <div class="menu-image"><img src="images/egusi.jpg" alt="Egusi Soup" loading="lazy"></div>
+                    <div class="menu-details">
+                        <h4>Classic Egusi Soup & Swallow</h4>
+                        <p class="menu-desc">Ground melon seeds cooked into a rich, nutty stew with spinach (or bitter leaf), crayfish, and tender assorted meats. Served with Pounded Yam, Eba, or Amala.</p>
+                        <p class="price">£15.00</p>
+                        <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Classic%20Egusi%20Soup" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Ewa Agonyin -->
+                <div class="menu-item">
+                    <div class="menu-image"><img src="images/ewa-agonyin.jpg" alt="Ewa Agonyin" loading="lazy"></div>
+                    <div class="menu-details">
+                        <h4>Ewa Agonyin (Beans & Sauce)</h4>
+                        <p class="menu-desc">A Lagos street-food classic. Soft, slow-cooked honey beans served with our signature dark, gritty, bleached palm oil sauce. Spicy, smoky, and incredibly addictive.</p>
+                        <p class="price">£12.00</p>
+                        <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Ewa%20Agonyin" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Yam Porridge -->
+                <div class="menu-item">
+                    <div class="menu-image"><img src="images/asaro.jpg" alt="Yam Porridge" loading="lazy"></div>
+                    <div class="menu-details">
+                        <h4>Yam Porridge (Asaro)</h4>
+                        <p class="menu-desc">Chunks of sweet yam simmered in a rich tomato, pepper, and crayfish base until soft and melting. A perfect balance of sweet and savory.</p>
+                        <p class="price">£15.00</p>
+                        <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Yam%20Porridge" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <!-- Event Catering Card -->
+                <div class="service-card">
+                    <div class="service-icon">🎉</div>
+                    <h3>Event Catering</h3>
+                    <p>Memorable celebrations with authentic flavors. From intimate gatherings to grand celebrations, we handle all details.</p>
+                </div>
+
+                <!-- Corporate Catering Card -->
+                <div class="service-card">
+                    <div class="service-icon">💼</div>
+                    <h3>Corporate Catering</h3>
+                    <p>Professional dining solutions for business meetings, conferences, and corporate events.</p>
+                </div>
+
+                <!-- Bulk Orders Card -->
+                <div class="service-card">
+                    <div class="service-icon">📦</div>
+                    <h3>Bulk Orders</h3>
+                    <p>Large quantities for organizations and groups. Custom packages available for wholesale pricing.</p>
+                </div>
+
+                <!-- Home Delivery Card -->
+                <div class="service-card">
+                    <div class="service-icon">🚗</div>
+                    <h3>Home Delivery</h3>
+                    <p>Fresh meals delivered to your doorstep. Quick turnaround with temperature-controlled packaging.</p>
+                </div>
+
+                <!-- Party Packages Card -->
+                <div class="service-card">
+                    <div class="service-icon">🎊</div>
+                    <h3>Party Packages</h3>
+                    <p>All-inclusive party solutions with catering, setup, and cleanup. Flexible menu customization.</p>
+                </div>
+
+                <!-- Additional Service -->
+                <div class="service-card">
+                    <div class="service-icon">👨‍🍳</div>
+                    <h3>Menu Customization</h3>
+                    <p>Personalized menus tailored to your preferences and dietary requirements. Consultation available.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Details</h3>
+                    <div class="contact-item">
+                        <span class="contact-label">📞 Phone:</span>
+                        <!-- Click-to-call link -->
+                        <a href="tel:+447756346343" class="contact-link">+447756 346343</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">💬 WhatsApp:</span>
+                        <!-- WhatsApp link - opens WhatsApp Web or mobile app -->
+                        <a href="https://wa.me/447756346343" target="_blank" class="contact-link">Message us on WhatsApp</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">🕐 Hours:</span>
+                        <p>Monday - Friday: 10:00 AM - 8:00 PM<br>
+                        Saturday: 10:00 AM - 10:00 PM<br>
+                        Sunday: Closed</p>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <!-- Update 'your-id' with a real Formspree ID for production -->
+                    <form id="contactForm" action="https://formspree.io/f/your-id" method="POST">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/447756346343" target="_blank" class="floating-whatsapp" title="Chat with us on WhatsApp">
+        💬
+    </a>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 JB-EDEN GARDEN. All rights reserved.</p>
+            <p>Authentic African & Caribbean Flavors | +447756 346343</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

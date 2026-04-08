@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu - JB-EDEN GARDEN</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Hamburger Menu Toggle (mobile) -->
+            <div class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu" role="button" tabindex="0">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <!-- Logo/Brand -->
+            <div class="nav-logo">
+                <img src="images/logo.png" alt="JB-EDEN GARDEN Logo" class="logo-img">
+                <span>JB-EDEN GARDEN</span>
+            </div>
+
+            <!-- Nav Links -->
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="menu.html" class="nav-link">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#services" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Search toggle (mobile only) -->
+            <button class="search-toggle-btn" id="searchToggle" aria-label="Toggle search">🔍</button>
+
+            <!-- Search Bar -->
+            <div class="search-container" id="searchContainer">
+                <input type="text" id="searchInput" class="search-input" placeholder="Search menu..." aria-label="Search menu">
+                <button id="searchBtn" class="search-btn" aria-label="Submit search">🔍</button>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- MENU SECTION -->
+    <section class="menu">
+        <div class="container">
+            <h2>Our Complete Menu</h2>
+
+            <!-- Rice Dishes Category -->
+            <div class="menu-category">
+                <h3>Rice Dishes</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/jollof.jpg" alt="Jollof Rice"></div>
+                        <div class="menu-details">
+                            <h4>Signature Smoky Party Jollof Rice</h4>
+                            <p class="menu-desc">Our signature Nigerian Party Jollof Rice is slow-cooked in a rich tomato and scotch bonnet reduction. Infused with authentic spices to achieve that distinct, nostalgic smoky aroma of Lagos. Served with Plantain.</p>
+                            <p class="price">Single: £12.50 (Chicken) / £15.00 (Meat/Fish)</p>
+                            <p class="price-bulk">Bulk (5L): £65.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20the%20Signature%20Smoky%20Party%20Jollof%20Rice" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/fried-rice.jpg" alt="Fried Rice"></div>
+                        <div class="menu-details">
+                            <h4>Nigerian Special Fried Rice</h4>
+                            <p class="menu-desc">Our Special Fried Rice is packed with fresh carrots, peas, and sweet corn, then stir-fried with shrimp and liver for a deep, savory taste. Perfectly paired with Grilled Chicken or Turkey.</p>
+                            <p class="price">Single: £12.50 (Chicken) / £15.00 (Meat/Fish)</p>
+                            <p class="price-bulk">Bulk (5L): £70.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20the%20Nigerian%20Special%20Fried%20Rice" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/native-rice.jpg" alt="Native Jollof Rice"></div>
+                        <div class="menu-details">
+                            <h4>Native Jollof Rice (Palm Oil Rice)</h4>
+                            <p class="menu-desc">Traditional village-style rice cooked with rich palm oil, locust beans (Iru), generous crayfish, and smoked fish. This is the authentic taste of the village.</p>
+                            <p class="price">Single: £15.00 (Assorted Meat)</p>
+                            <p class="price-bulk">Bulk (5L): £80.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Native%20Jollof%20Rice" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/ofada.jpg" alt="Ofada Rice"></div>
+                        <div class="menu-details">
+                            <h4>Ofada Rice & Ayamase Sauce</h4>
+                            <p class="menu-desc">The premium "Designer Stew." Spicy Green Pepper sauce cooked with bleached palm oil, Iru (locust beans), and chunks of assorted meat. Served with aromatic, unpolished local Ofada rice.</p>
+                            <p class="price">Single: £17.50 (Assorted Meat)</p>
+                            <p class="price-bulk">Bulk (3L Sauce): £90.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Ofada%20Rice%20and%20Ayamase%20Sauce" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/white-rice.jpg" alt="White Rice"></div>
+                        <div class="menu-details">
+                            <h4>Classic White Rice</h4>
+                            <p class="menu-desc">Premium long-grain white rice, steamed to fluffy perfection. The perfect canvas for our rich soups and stews.</p>
+                            <p class="price">Single: £4.50</p>
+                            <p class="price-bulk">Bulk (5L): £35.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20White%20Rice" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/rice-peas.jpg" alt="Rice and Peas"></div>
+                        <div class="menu-details">
+                            <h4>Caribbean Style Rice & Peas</h4>
+                            <p class="menu-desc">Aromatic basmati rice cooked with coconut milk, kidney beans, and fresh thyme for an authentic island flavor.</p>
+                            <p class="price">Single: £6.00</p>
+                            <p class="price-bulk">Bulk (5L): £45.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Rice%20and%20Peas" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soups & Swallow Category -->
+            <div class="menu-category">
+                <h3>Swallow/Soup</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/egusi.jpg" alt="Egusi"></div>
+                        <div class="menu-details">
+                            <h4>Classic Egusi Soup & Swallow</h4>
+                            <p class="menu-desc">Ground melon seeds cooked into a rich, nutty stew with spinach (or bitter leaf), crayfish, and tender assorted meats. Served with Pounded Yam, Eba, or Amala.</p>
+                            <p class="price">Single: £15.00 (Assorted Meat)</p>
+                            <p class="price-bulk">Bulk (3L): £65.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Classic%20Egusi%20Soup" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/efo-riro.jpg" alt="Efo Riro"></div>
+                        <div class="menu-details">
+                            <h4>Efo Riro (Spinach Stew)</h4>
+                            <p class="menu-desc">"Vegetable Soup" done right. Fresh spinach sautéed in a rich pepper base with crayfish, locust beans (Iru), and dried fish. A healthy, protein-packed keto-friendly option.</p>
+                            <p class="price">Single: £15.00 (Assorted Meat)</p>
+                            <p class="price-bulk">Bulk (3L): £70.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Efo%20Riro" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/ogbono.jpg" alt="Ogbono"></div>
+                        <div class="menu-details">
+                            <h4>Ogbono Soup (Draw Soup)</h4>
+                            <p class="menu-desc">A thick, silky, and hearty "Draw Soup" made from wild mango seeds. Cooked with dry fish and rich meat stock for a deep, earthy flavor. Best enjoyed with Fufu or Pounded Yam.</p>
+                            <p class="price">Single: £15.00 (Assorted Meat)</p>
+                            <p class="price-bulk">Bulk (3L): £65.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Ogbono%20Soup" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/okra.jpg" alt="Okra"></div>
+                        <div class="menu-details">
+                            <h4>Okra Soup (Ila Alasepo)</h4>
+                            <p class="menu-desc">Freshly chopped okra cooked with fresh peppers, crayfish, and proteins. We keep it crunchy and fresh—never slimy. A light yet filling comfort meal.</p>
+                            <p class="price">Single: £15.00 (Assorted Meat)</p>
+                            <p class="price-bulk">Bulk (3L): £60.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Okra%20Soup" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Proteins Category -->
+            <div class="menu-category">
+                <h3>Grilled & Braised Proteins</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/jerk-chicken.jpg" alt="Jerk Chicken"></div>
+                        <div class="menu-details">
+                            <h4>Authentic Jerk Chicken</h4>
+                            <p class="menu-desc">Quarter chicken marinated for 24 hours in our house-made pimento and scotch bonnet jerk seasoning, then flame-grilled.</p>
+                            <p class="price">Single Portion: £9.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Jerk%20Chicken" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/curry-goat.jpg" alt="Curry Goat"></div>
+                        <div class="menu-details">
+                            <h4>Slow-Cooked Curry Goat</h4>
+                            <p class="menu-desc">Tender cuts of goat meat slow-simmered in a rich, aromatic Jamaican curry gravy with potatoes and carrots.</p>
+                            <p class="price">Single Portion: £12.00</p>
+                            <p class="price-bulk">Bulk (3L): £85.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Curry%20Goat" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/fried-chicken.jpg" alt="Fried Chicken"></div>
+                        <div class="menu-details">
+                            <h4>Seasoned Fried Chicken</h4>
+                            <p class="menu-desc">Crispy, golden-brown chicken seasoned with a secret blend of herbs and spices. Juicy on the inside, crunchy on the outside.</p>
+                            <p class="price">Single Portion: £8.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Fried%20Chicken" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/turkey.jpg" alt="Turkey"></div>
+                        <div class="menu-details">
+                            <h4>Grilled Peppered Turkey</h4>
+                            <p class="menu-desc">Succulent turkey chunks fried and tossed in a spicy tomato and onion garnish for an extra kick of flavor.</p>
+                            <p class="price">Single Portion: £10.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Peppered%20Turkey" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/assorted-meat.jpg" alt="Assorted Meat"></div>
+                        <div class="menu-details">
+                            <h4>Assorted Meat Selection</h4>
+                            <p class="menu-desc">A mix of tender beef, tripe (shaki), and cow skin (ponmo) slow-cooked in a spicy pepper sauce.</p>
+                            <p class="price">Single Portion: £10.00</p>
+                            <p class="price-bulk">Bulk (3L): £75.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Assorted%20Meat" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/swallow.jpg" alt="Swallow Options"></div>
+                        <div class="menu-details">
+                            <h4>Extra Swallow</h4>
+                            <p class="menu-desc">Your choice of Pounded Yam, Amala, or Eba. Hand-prepared and served hot to accompany your favorite soup.</p>
+                            <p class="price">Per Portion: £4.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20extra%20Swallow" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Specials Category -->
+            <div class="menu-category">
+                <h3>Specials</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/ewa-agonyin.jpg" alt="Ewa Agonyin"></div>
+                        <div class="menu-details">
+                            <h4>Ewa Agonyin (Beans & Sauce)</h4>
+                            <p class="menu-desc">A Lagos street-food classic. Soft, slow-cooked honey beans served with our signature dark, gritty, bleached palm oil sauce. Spicy, smoky, and incredibly addictive.</p>
+                            <p class="price">Single: £12.00</p>
+                            <p class="price-bulk">Bulk (5L): £55.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Ewa%20Agonyin" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/asaro.jpg" alt="Yam Porridge"></div>
+                        <div class="menu-details">
+                            <h4>Yam Porridge (Asaro)</h4>
+                            <p class="menu-desc">Chunks of sweet yam simmered in a rich tomato, pepper, and crayfish base until soft and melting. A perfect balance of sweet and savory.</p>
+                            <p class="price">Single: £15.00 (Assorted Meat)</p>
+                            <p class="price-bulk">Bulk (5L): £65.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Yam%20Porridge" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sides Category -->
+            <div class="menu-category">
+                <h3>Sides</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/plantain.jpg" alt="Golden Fried Plantain"></div>
+                        <div class="menu-details">
+                            <h4>Golden Fried Plantain (Dodo)</h4>
+                            <p class="menu-desc">The legendary side dish. Sweet, ripe plantains sliced and fried until golden brown and caramelized.</p>
+                            <p class="price">£4.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Fried%20Plantain" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/moin-moin.jpg" alt="Moi Moi"></div>
+                        <div class="menu-details">
+                            <h4>Moi Moi</h4>
+                            <p class="menu-desc">Savory steamed bean pudding made from peeled beans, peppers, and onions. Enriched with egg and corned beef.</p>
+                            <p class="price">£3.50</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Moi%20Moi" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/meat-pie.jpg" alt="Meat Pie"></div>
+                        <div class="menu-details">
+                            <h4>Signature Meat Pie</h4>
+                            <p class="menu-desc">Shortcrust pastry filled with seasoned minced beef, potatoes, and carrots. Baked until golden brown.</p>
+                            <p class="price">£3.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Meat%20Pie" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/fish-pie.jpg" alt="Fish Pie"></div>
+                        <div class="menu-details">
+                            <h4>Flaky Fish Pie</h4>
+                            <p class="menu-desc">Golden pastry filled with spiced mackerel and vegetables. A light and savory snack.</p>
+                            <p class="price">£3.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Fish%20Pie" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/patties.jpg" alt="Jamaican Patties"></div>
+                        <div class="menu-details">
+                            <h4>Caribbean Beef Patties</h4>
+                            <p class="menu-desc">Flaky, yellow-crust pastry filled with spiced ground beef. An iconic Caribbean street food staple.</p>
+                            <p class="price">£3.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Patties" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/fried-yam.jpg" alt="Fried Yam"></div>
+                        <div class="menu-details">
+                            <h4>Fried Yam (Dundun)</h4>
+                            <p class="menu-desc">Crispy fried yam slices served with our signature spicy tomato and pepper dipping sauce.</p>
+                            <p class="price">£4.00</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Fried%20Yam" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image"><img src="images/yam-stew.jpg" alt="Yam and Stew"></div>
+                        <div class="menu-details">
+                            <h4>Boiled Yam & Garden Egg Stew</h4>
+                            <p class="menu-desc">Traditional boiled yam served with a rich, savory garden egg (African eggplant) stew.</p>
+                            <p class="price">£4.50</p>
+                            <a href="https://wa.me/447756346343?text=I%20would%20like%20to%20order%20Yam%20and%20Stew" target="_blank" class="btn btn-order">Order on WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/447756346343" target="_blank" class="floating-whatsapp" title="Chat with us on WhatsApp">
+        💬
+    </a>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 JB-EDEN GARDEN. All rights reserved.</p>
+            <p>Authentic African & Caribbean Flavors | +447756 346343</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
